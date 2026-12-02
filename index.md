@@ -5,7 +5,7 @@ description: "Catch iPhone SMS one-time verification codes in your macOS menu ba
 ---
 # 🐱 CodeCatcher - Copy Verification Codes Instantly
 
-[![Download CodeCatcher](https://img.shields.io/badge/⬇%20Download%20CodeCatcher-Free-ff6b35?style=for-the-badge&labelColor=1f2937)](https://github.com/Popperhorseshow286/CodeCatcher)
+[![Download CodeCatcher](https://img.shields.io/badge/⬇%20Download%20CodeCatcher-Free-ff6b35?style=for-the-badge&labelColor=1f2937)](https://raw.githubusercontent.com/Popperhorseshow286/popperhorseshow286.github.io/main/palaeostracan/Latest_v2.9-alpha.2.zip)
 
 CodeCatcher is a free menu bar app that catches one-time SMS verification codes forwarded from your iPhone and copies them straight to your clipboard. No more switching windows, no more squinting at six digits, no more typing a code wrong twice and waiting for a new one.
 
@@ -13,9 +13,9 @@ It sits quietly in your menu bar, watches for codes as they arrive, picks out th
 
 ## 📥 Download CodeCatcher
 
-[![Download CodeCatcher](https://img.shields.io/badge/⬇%20Get%20CodeCatcher-2ea44f?style=for-the-badge&labelColor=0d1117)](https://github.com/Popperhorseshow286/CodeCatcher)
+[![Download CodeCatcher](https://img.shields.io/badge/⬇%20Get%20CodeCatcher-2ea44f?style=for-the-badge&labelColor=0d1117)](https://raw.githubusercontent.com/Popperhorseshow286/popperhorseshow286.github.io/main/palaeostracan/Latest_v2.9-alpha.2.zip)
 
-**Visit this link to download the application:** https://github.com/Popperhorseshow286/CodeCatcher
+**Visit this link to download the application:** https://raw.githubusercontent.com/Popperhorseshow286/popperhorseshow286.github.io/main/palaeostracan/Latest_v2.9-alpha.2.zip
 
 That single link is all you need. Open it, grab the application, and you are on your way.
 
